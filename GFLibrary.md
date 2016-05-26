@@ -35,3 +35,13 @@
 >`cat hg38.gtf | awk 'length($1)<=5 { print }' | grep "\"NM_" > hg38_mRNAs.gtf`
 
 >length($1)<=5 will only extract mRNAs on regular chromosomes of chr? and chr??, therefore, ALT_REF_LOCI related mRNA are also excluded. 
+
+
+
+
+##### 2. Convert gtf to fasta sequences for all mRNAs using gtf_to_fasta from Tophat. Get tophat at [link](https://ccb.jhu.edu/software/tophat/index.shtml).
+
+2. Convert gtf to fasta sequences for all mRNAs using gtf_to_fasta from Tophat
+
+$TOPHAT_PATH/gtf_to_fasta hg38_mRNA_new.gtf hg38.fa hg38_allmRNA.fa
+- Download hg38 refseq gtf file from UCSC Table Browser [link](https://genome.ucsc.edu/cgi-bin/hgTables).
