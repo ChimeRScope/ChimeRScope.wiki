@@ -26,6 +26,32 @@ Other technical advantages of ChimeRScope include
 
 - Set up **jre7** or higher (download [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 
-- Download **GF-library**
 
--- hg38/GRCh38 (~1.7G) 
+---
+
+## Usage
+
+**ChimeRScope.jar** has 4 different tools
+
+**Builder**  - Create GF-library
+
+**Scanner**  - Identify Fusion Event Supporting Reads (FESRs)
+
+**Sweeper**  - Predict fusions from FESRs
+
+**Examiner** - Alignment module to determine fusion junctions. Also generates SVG outputs 
+
+# Detailed steps for ChimeRScope is described as followed.
+
+- [Download](download GFlibrarylink) **GF-library** or Customize your own GF-library \[[Instructions](link)\]
+
+- **Discordant alignment** (Use Tophat as an example)
+
+- **ChimeRScope.jar Scanner** [Instructions and outputs](Scanner)
+
+- **ChimeRScope.jar Sweeper** [Instructions and outputs](Sweeper)
+
+- Manually filtering \(optional\) [Instructions and outputs](Sweeper)
+
+- **ChimeRScope.jar Examiner** [Instructions and outputs](Examiner)
+
