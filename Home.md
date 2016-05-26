@@ -1,0 +1,12 @@
+## Welcome to the ChimeRScope wiki!
+
+ChimeRScope is a java application (distributed as JAR file) that uses a novel alignment-free approach for discovering fusion genes from transcriptome-sequencing (RNA-seq) datasets. Prediction results from simulated datasets and real datasets show that our method achieves the best prediction accuracy, comparing to all other published methods (SOAPfuse, JAFFA, FusionCatcher, etc.). 
+
+Other technical advantages of ChimeRScope include
+
+1. Easy to install and configure. 
+   Set up Java Runtime Environment 6.0 or higher and download several files and you are good to go. 
+2. Works on other species as well.
+   Many other tools are hard to configure for non-human species.
+3. Serves as a branch pipeline for regular RNA-seq data analysis pipeline (Toxedo pipeline).
+   Analyze unmapped reads from Tuxedo pipeline
