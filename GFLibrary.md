@@ -92,7 +92,7 @@ Click **```submit```** and save the file as **```geneFamily.txt```**
 
 ##### 5. Create k-mer library file by running ChimeRScope.jar Builder
 
-Organize library files by parameters, e.g., create directory**```./GF_lib/homo_sapiens/```** (Optional)
+Organize library files by parameters, e.g., create directory**```./GF_lib/homo_sapiens/```** (Example)
 
 > `java -jar $PATH_TO_CRS/ChimeRScope.jar Builder \`<br>
 > `-i hg38_allmRNA.fa \`<br>
