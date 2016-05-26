@@ -25,13 +25,13 @@
 
 >output format: **```GTF - gene transfer format```**
 
->output file: **```hg38_Allrefseq.gtf```**
+>output file: **```hg38.gtf```**
 
 >file type returned: **```plain text```** (use gzip also works) 
 
 
 - Extract all mRNA entries on chr1-22 chrX, chrY, ChrM from the gtf file using awk on linux. 
 
->`cat hg38_Allrefseq.gtf | awk 'length($1)<=5 { print }' | grep "\"NM_" > hg38_mRNAs.gtf`
+>`cat hg38.gtf | awk 'length($1)<=5 { print }' | grep "\"NM_" > hg38_mRNAs.gtf`
 
 >length($1)<=5 will only extract mRNAs on regular chromosomes of chr? and chr??, therefore, ALT_REF_LOCI related mRNA are also excluded. 
