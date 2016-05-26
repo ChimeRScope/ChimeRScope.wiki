@@ -27,4 +27,5 @@ Other technical advantages of ChimeRScope include
 - Set up **jre7** or higher (download [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 
 - Download **GF-library**
+
 -- hg38/GRCh38 (~1.7G) 
