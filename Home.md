@@ -33,7 +33,7 @@ Other technical advantages of ChimeRScope include
 
 **ChimeRScope.jar** has 4 different tools
 
-**Builder**  - Create GF-library
+**Builder**  - Create Gene Fingerprint library (GF-library)
 
 **Scanner**  - Identify Fusion Event Supporting Reads (FESRs)
 
