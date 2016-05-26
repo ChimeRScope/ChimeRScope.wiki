@@ -6,7 +6,7 @@ Other technical advantages of ChimeRScope include
 
 1. Easy to install and configure.
 
-   Set up Java Runtime Environment 6.0 or higher and download several files and you are good to go. 
+   Set up Java Runtime Environment 7 or higher and download several files and you are good to go. 
 2. Works on other species as well.
 
    Many other tools are hard to configure for non-human species.
@@ -23,3 +23,7 @@ Other technical advantages of ChimeRScope include
 ## Installation
 
 Download **ChimeRScope.jar** [here](https://docs.google.com/uc?authuser=0&id=0B3_OXqkiNsjaVDBWeENMQVp5WWc&export=download)
+
+# Prerequisition
+
+Set up jre7 or higher (download [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
