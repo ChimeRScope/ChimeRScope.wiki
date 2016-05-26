@@ -17,3 +17,8 @@ Other technical advantages of ChimeRScope include
 4. Graphical User Interface for easier result interpretation. 
 
    ChimeRScope offers SVG outputs. We also provides wrapper scripts for ChimeRScope Galaxy server version. 
+
+---
+
+## Installation
+
