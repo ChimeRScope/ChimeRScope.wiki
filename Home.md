@@ -22,4 +22,4 @@ Other technical advantages of ChimeRScope include
 
 ## Installation
 
-Download ChimeRScope.jar [here](https://drive.google.com/open?id=0B3_OXqkiNsjaVDBWeENMQVp5WWc)
+Download ChimeRScope.jar [here](https://docs.google.com/uc?authuser=0&id=0B3_OXqkiNsjaVDBWeENMQVp5WWc&export=download)
