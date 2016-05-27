@@ -117,6 +117,8 @@ Under **```./GF_lib/homo_sapiens/```**, it should contain 5 files with the same 
 > **```hg38_mRNA_k17.lib```**<br>
 > **```hg38_mRNA_k17.loc```**<br>
 
+Create an empty gene family file **```hg38_mRNA_k17.gf```** if not intent to use gene family filter. 
+
 Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix of the library. e.g.,
 
 > `-lib ./GF_lib/homo_sapiens/hg38_mRNA_k17`
