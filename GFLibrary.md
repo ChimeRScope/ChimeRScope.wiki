@@ -100,7 +100,7 @@ Organize library files by parameters, e.g., create directory**```./GF_lib/homo_s
 > `-id refseq2gs.txt \`<br>
 > `-o ./GF_lib/homo_sapiens/hg38_mRNA_k17`<br>
 
-it will creates three files, *.ids *.loc, *.lib
+it will creates three files, *.ids *.loc, *.lib. Refer to ChimeRScope [paper](link) for selection of k.
 
 ##### 6. Link other files to the GF-library directory
 
