@@ -1,17 +1,17 @@
 ## User manual for ChimeRScope
 
-##  Gene Fingerprint library
+####  Gene Fingerprint library
 
 ---
 
-### Download links for pre-built GF-libraries
+###### Download links for pre-built GF-libraries
 
 
 ===
 
-### Customize your own library files (hg38 as an example)
+###### Customize your own library files (hg38 as an example)
 
-##### 1. Obtain gtf file with all mRNA entries.
+####### 1. Obtain gtf file with all mRNA entries.
 
 
 - Download hg38 refseq gtf file from UCSC Table Browser [link](https://genome.ucsc.edu/cgi-bin/hgTables). 
@@ -41,7 +41,7 @@
 
 
 
-##### 2. Convert gtf to fasta sequences for all mRNAs using gtf_to_fasta from Tophat [link](https://ccb.jhu.edu/software/tophat/index.shtml).
+####### 2. Convert gtf to fasta sequences for all mRNAs using gtf_to_fasta from Tophat [link](https://ccb.jhu.edu/software/tophat/index.shtml).
 
 - Download hg38 fasta file (same version as gtf file) from UCSC download [page](http://hgdownload.soe.ucsc.edu/downloads.html). Link for hg38.fa.gz click [here](http://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/)
 
@@ -53,7 +53,7 @@
 >`$TOPHAT_PATH/gtf_to_fasta hg38_mRNAs.gtf hg38.fa hg38_allmRNA.fa`
 
 
-##### 3. Download file for refseq ID and gene symbol conversion. From USCS genome browser [link](https://genome.ucsc.edu/cgi-bin/hgTables). 
+####### 3. Download file for refseq ID and gene symbol conversion. From USCS genome browser [link](https://genome.ucsc.edu/cgi-bin/hgTables). 
 
 >clade: **```Mammal```** genome: **```Human```** assembly: **```Dec. 2013 (GRCh38/hg38)```**
 
@@ -77,7 +77,7 @@ Click **```get output```**
 
 Click **```get output```**
 
-##### 4. Download gene family information from HGNC database (Optional/Recommended) [link](http://www.genenames.org/)
+####### 4. Download gene family information from HGNC database (Optional/Recommended) [link](http://www.genenames.org/)
 
 > Mouse over **```Downloads```** -> click **```Custom Downloads```**
 
@@ -92,7 +92,7 @@ Click **```get output```**
 Click **```submit```** and save the file as **```geneFamily.txt```**
 
 
-##### 5. Create k-mer library file by running ChimeRScope.jar Builder
+####### 5. Create k-mer library file by running ChimeRScope.jar Builder
 
 Organize library files by parameters, e.g., create directory**```./GF_lib/homo_sapiens/```** (Example)
 
@@ -104,12 +104,12 @@ Organize library files by parameters, e.g., create directory**```./GF_lib/homo_s
 
 it will creates three files, *.ids *.loc, *.lib. Refer to ChimeRScope [paper](link) for the selection of k.
 
-##### 6. Link other files to the GF-library directory
+####### 6. Link other files to the GF-library directory
 
 > `ln -s hg38_allmRNA.fa ./GF_lib/homo_sapiens/hg38_mRNA_k17.fa`<br>
 > `ln -s geneFamily.txt ./GF_lib/homo_sapiens/hg38_mRNA_k17.gf`
 
-##### 7. Summary
+####### 7. Summary
 
 Under **```./GF_lib/homo_sapiens/```**, it should contain 5 files with the same prefix. They are, 
 
