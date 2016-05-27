@@ -2,7 +2,7 @@
 
 - Set up **jre7** or higher (from oracle.com [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 
-- Download **ChimeRScope.jar** [here](https://docs.google.com/uc?authuser=0&id=0B3_OXqkiNsjaVDBWeENMQVp5WWc&export=download)
+- Download **ChimeRScope.jar** [here](https://docs.google.com/uc?authuser=0&id=0B3_OXqkiNsjaRjVvOEU2TmozSGs&export=download)
 
 - No special installation is required for ChimeRScope
 
