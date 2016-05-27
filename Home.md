@@ -43,7 +43,7 @@ Other technical advantages of ChimeRScope include
 
 # User manual.
 
-([complete pipeline](link))
+### [complete pipeline](link)
 
 - [Download](https://github.com/YouLiBioinfo/ChimeRScope/wiki/GFLibrary#download-links-for-pre-built-gf-libraries) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/YouLiBioinfo/ChimeRScope/wiki/GFLibrary#customize-your-own-library-files-hg38-as-an-example)\]
 
