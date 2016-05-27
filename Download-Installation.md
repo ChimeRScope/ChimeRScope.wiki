@@ -11,9 +11,9 @@
 
 - For extracting discordant reads and customizing GF-libraries
 
-[Tophat/Tophat2](https://ccb.jhu.edu/software/tophat/index.shtml)
+[Tophat/Tophat2](https://ccb.jhu.edu/software/tophat/index.shtml): aligner for RNA-seq data. Also ofter several other useful tools
 
-[samtools](http://samtools.sourceforge.net/)
+[samtools](http://samtools.sourceforge.net/): Manipulating alignment files in SAM/BAM format
 
-[bedTools](http://bedtools.readthedocs.io/en/latest/content/tools/bamtofastq.html)
+[bedTools](http://bedtools.readthedocs.io/en/latest/content/tools/bamtofastq.html): Used for converting Bam files to fastq files
 
