@@ -43,7 +43,7 @@ Other technical advantages of ChimeRScope include
 
 # Detailed steps for ChimeRScope is described as followed.
 
-- [Download](download GFlibrarylink) **GF-library** or **Customize** your own GF-library \[[Instructions](link)\]
+- [Download](download GFlibrarylink) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/YouLiBioinfo/ChimeRScope/wiki/GFLibrary#customize-your-own-library-files-hg38-as-an-example)\]
 
 - **Discordant alignment** (Use Tophat as an example)
 
