@@ -1,0 +1,14 @@
+## Installation
+
+- Download **ChimeRScope.jar** [here](https://docs.google.com/uc?authuser=0&id=0B3_OXqkiNsjaVDBWeENMQVp5WWc&export=download)
+
+- Set up **jre7** or higher (from oracle.com [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
+
+
+## Other required tools
+
+[Tophat/Tophat2](https://ccb.jhu.edu/software/tophat/index.shtml)
+
+[samtools](http://samtools.sourceforge.net/)
+
+[bedTools](http://bedtools.readthedocs.io/en/latest/content/tools/bamtofastq.html)
