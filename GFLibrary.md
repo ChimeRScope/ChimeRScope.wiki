@@ -116,3 +116,7 @@ Under **```./GF_lib/homo_sapiens/```**, it should contain 5 files with the same 
 > **```hg38_mRNA_k17.ids```**<br>
 > **```hg38_mRNA_k17.lib```**<br>
 > **```hg38_mRNA_k17.loc```**<br>
+
+Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix of the library. e.g.,
+
+> `-lib ./GF_lib/homo_sapiens/hg38_mRNA_k17`
