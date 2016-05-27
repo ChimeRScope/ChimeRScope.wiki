@@ -1,1 +1,126 @@
-([complete pipeline](link))
+## User manual for ChimeRScope
+
+##  Gene Fingerprint library
+
+---
+
+### Download links for pre-built GF-libraries
+
+
+===
+
+### Customize your own library files (hg38 as an example)
+
+##### 1. Obtain gtf file with all mRNA entries.
+
+
+- Download hg38 refseq gtf file from UCSC Table Browser [link](https://genome.ucsc.edu/cgi-bin/hgTables). 
+
+
+>clade: **```Mammal```** genome: **```Human```** assembly: **```Dec. 2013 (GRCh38/hg38)```**
+
+>group: **```Genes and Gene Predictions```**       track: **```RefSeq Genes```**
+
+>table: **```refGene```**
+
+>region: **```genome```**
+
+>output format: **```GTF - gene transfer format```**
+
+>output file: **```hg38.gtf```**
+
+>file type returned: **```plain text```** (use gzip also works) 
+
+
+- Extract all mRNA entries on chr1-22 chrX, chrY, ChrM from the gtf file using awk on linux. 
+
+>`cat hg38.gtf | awk 'length($1)<=5 { print }' | grep "\"NM_" > hg38_mRNAs.gtf`
+
+>length($1)<=5 will only extract mRNAs on regular chromosomes of chr? and chr??, therefore, ALT_REF_LOCI related mRNA are also excluded. 
+
+
+
+
+##### 2. Convert gtf to fasta sequences for all mRNAs using gtf_to_fasta from Tophat [link](https://ccb.jhu.edu/software/tophat/index.shtml).
+
+- Download hg38 fasta file (same version as gtf file) from UCSC download [page](http://hgdownload.soe.ucsc.edu/downloads.html). Link for hg38.fa.gz click [here](http://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/)
+
+>`##Unzip the file`<br>
+>`gunzip hg38.fa.gz` 
+
+- Convert gtf to fasta sequences for all mRNAs using gtf_to_fasta from Tophat
+
+>`$TOPHAT_PATH/gtf_to_fasta hg38_mRNAs.gtf hg38.fa hg38_allmRNA.fa`
+
+
+##### 3. Download file for refseq ID and gene symbol conversion. From USCS genome browser [link](https://genome.ucsc.edu/cgi-bin/hgTables). 
+
+>clade: **```Mammal```** genome: **```Human```** assembly: **```Dec. 2013 (GRCh38/hg38)```**
+
+>group: **```Genes and Gene Predictions```**       track: **```RefSeq Genes```**
+
+>table: **```refGene```**
+
+>region: **```genome```**
+
+>output format: **```selected fields from primary and related tables```**
+
+>output file: **```refseq2gs.txt```**
+
+>file type returned: **```plain text```** (use gzip also works) 
+
+Click **```get output```**
+
+> under **```Select Fields from hg38.refGene```**
+
+> Select only **```name```** and **```name2```**
+
+Click **```get output```**
+
+##### 4. Download gene family information from HGNC database (Optional/Recommended) [link](http://www.genenames.org/)
+
+> Mouse over **```Downloads```** -> click **```Custom Downloads```**
+
+> under **```Curated by the HGNC```**
+
+> Make sure only to select **```RefSeq IDs```** and **```Gene Family ID```**.
+
+> Uncheck all under **```Downloaded from external sources```**
+
+> Default on all other cells
+
+Click **```submit```** and save the file as **```geneFamily.txt```**
+
+
+##### 5. Create k-mer library file by running ChimeRScope.jar Builder
+
+Organize library files by parameters, e.g., create directory**```./GF_lib/homo_sapiens/```** (Example)
+
+> `java -jar $PATH_TO_CRS/ChimeRScope.jar Builder \`<br>
+> `-i hg38_allmRNA.fa \`<br>
+> `-k 17 \`<br>
+> `-id refseq2gs.txt \`<br>
+> `-o ./GF_lib/homo_sapiens/hg38_mRNA_k17`<br>
+
+it will creates three files, *.ids *.loc, *.lib. Refer to ChimeRScope [paper](link) for the selection of k.
+
+##### 6. Link other files to the GF-library directory
+
+> `ln -s hg38_allmRNA.fa ./GF_lib/homo_sapiens/hg38_mRNA_k17.fa`<br>
+> `ln -s geneFamily.txt ./GF_lib/homo_sapiens/hg38_mRNA_k17.gf`
+
+##### 7. Summary
+
+Under **```./GF_lib/homo_sapiens/```**, it should contain 5 files with the same prefix. They are, 
+
+> **```hg38_mRNA_k17.fa```**<br>
+> **```hg38_mRNA_k17.gf```**<br>
+> **```hg38_mRNA_k17.ids```**<br>
+> **```hg38_mRNA_k17.lib```**<br>
+> **```hg38_mRNA_k17.loc```**<br>
+
+Create an empty gene family file **```hg38_mRNA_k17.gf```** if not intent to use gene family filter. 
+
+Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix of the library. e.g.,
+
+> `-lib ./GF_lib/homo_sapiens/hg38_mRNA_k17`
