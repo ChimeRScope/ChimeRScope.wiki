@@ -33,4 +33,4 @@
 
 > `bamToFastq -i unmapped_sorted_primary.bam -fq unmapped_1.fastq -fq2 unmapped_2.fastq`
 
-**```unmapped_1.fastq```** and **```unmapped_2.fastq```** will be the input reads for **ChimeRScope Scanner**
+**```unmapped_1.fastq```** and **```unmapped_2.fastq```** will be the input reads for **ChimeRScope [Scanner](https://github.com/YouLiBioinfo/ChimeRScope/wiki/ChimeRScope_Scanner)**
