@@ -107,7 +107,7 @@ it will creates three files, *.ids *.loc, *.lib
 > `ln -s hg38_allmRNA.fa ./GF_lib/homo_sapiens/hg38_mRNA_k17.fa`<br>
 > `ln -s geneFamily.txt ./GF_lib/homo_sapiens/hg38_mRNA_k17.gf`
 
-##### Summary
+##### 7. Summary
 
 Under **```./GF_lib/homo_sapiens/```**, it should contain 5 files with the same prefix. They are, 
 
