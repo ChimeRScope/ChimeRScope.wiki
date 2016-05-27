@@ -41,7 +41,9 @@ Other technical advantages of ChimeRScope include
 
 **Examiner** - Alignment module to determine fusion junctions. Also generates SVG outputs 
 
-# User manual ([complete pipeline](link)).
+# User manual.
+
+([complete pipeline](link))
 
 - [Download](https://github.com/YouLiBioinfo/ChimeRScope/wiki/GFLibrary#download-links-for-pre-built-gf-libraries) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/YouLiBioinfo/ChimeRScope/wiki/GFLibrary#customize-your-own-library-files-hg38-as-an-example)\]
 
