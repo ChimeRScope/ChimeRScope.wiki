@@ -35,13 +35,13 @@ Other technical advantages of ChimeRScope include
 
 # User manual.
 
-**[Complete pipeline](https://github.com/YouLiBioinfo/ChimeRScope/wiki/ChimeRScopeManual)**
+**[Complete pipeline](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)**
 
-- [Download](https://github.com/YouLiBioinfo/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/YouLiBioinfo/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example)\]
+- [Download](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example)\]
 
-- **Discordant alignment** (Use Tophat as an example) [Instructions](https://github.com/YouLiBioinfo/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
+- **Discordant alignment** (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
 
-- **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/YouLiBioinfo/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
+- **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
 
 - **ChimeRScope.jar Sweeper** [Instructions and outputs](Sweeper)
 
