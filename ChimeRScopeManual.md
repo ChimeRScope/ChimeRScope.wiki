@@ -169,12 +169,27 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 
 ###### ChimeRScope Scanner identifies Fusion Event Supporting Reads from the k-mer composition of the paired-end reads. 
 
-> `java -Xmx20g -jar ChimeRScope.jar Scanner \`<br>
+> `java -Xmx40g -jar ChimeRScope.jar Scanner \`<br>
 >	`-fq1 unmapped_1.fastq \`<br>
 >	`-fq2 unmapped_2.fastq \`<br>
 >	`-k 17 \`<br>
 >	`-d 12 \`<br>
 >	`-lib hg38_mRNA_k17 \`<br>
->	`-t 10 \`<br>
+>	`-t 20 \`<br>
 >	`-o chimeRScope_out `<br>
+
+---
+
+####  Usage for ChimeRScope Sweeper
+
+
+###### ChimeRScope Sweeper predicts fusion candidates from FESRs 
+
+> `java -Xmx40g -jar ChimeRScope.jar Sweeper \`<br>
+>	`-i chimeRScope_out/raw_FESRs.txt \`<br>
+>	`-cc 0.2 \`<br>
+>	`-mc 0.36 \`<br>
+>	`-rn 2 \`<br>
+>	`-lib hg38_mRNA_k17 `<br>
+
 
