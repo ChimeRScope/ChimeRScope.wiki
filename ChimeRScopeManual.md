@@ -282,4 +282,4 @@ Delimiter of the text file is ";". Each field is shown as follows,
 | 13 | 241	241	G	A | variation list, separated by ";" |
 
 
-- **```examiner_fusionSeqs.txt```** contains sequences near fusion junctions for selected fusion genes (based on option **```-i```**). It is a tab-delimited text file. First field is the name of the fusion gene **```[Gene1&Gene2]```**. The second field is the fusion sequences near each side of the fusion junction (+/-100bp), separated by |||. 
+- **```examiner_fusionSeqs.txt```** contains sequences near fusion junctions for selected fusion genes (based on option **```-i```**). It is a tab-delimited text file. First field is the name of the fusion gene **```[Gene1&Gene2]```**. The second field is the fusion sequences near each side of the fusion junction (~ +/-100bp), separated by "|||" (Gene1_100bp|||Gene2_100bp). 
