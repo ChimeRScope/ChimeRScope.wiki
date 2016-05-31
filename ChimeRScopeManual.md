@@ -293,5 +293,5 @@ Delimiter of the text file is ";". Each field is shown as follows,
 
 - **```svgFigures.zip```** is the zipped file for **```svgFigures```** directory. **```svgFigures```** contains all svg figures for all fusion genes in the **```examiner_finalResult.txt```**
 
-Example SVG image [HNRNPM_VAV1.svg](https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg)
+Example SVG image [HNRNPM_VAV1.svg](https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg). Open with Chrome or other internet explore that supports SVG format. 
 
