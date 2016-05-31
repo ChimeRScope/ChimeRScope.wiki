@@ -210,10 +210,21 @@ ChimeRScope Sweeper outputs two files
 
 The first file is a binary file with all the FESRs sequences, which will be used for ChimeRScope Examiner. The second file, **```raw_FESRs.txt_rawFusions.txt```**, shows the list of the fusion candidates. It is a tab-delimited file with following information.
 
+In **```raw_FESRs.txt_rawFusions.txt```**: 
+
 | FusionGene(G1&G2) | ConfidentScore | FESR_MaxScore | FESR_MinScore | NumberOfFESRs | Gene1_count | Gene2_count       | Homology | AlignmentScore | Distance_ReadThrough | InReferenceList |
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
+| Field1 | Field2 | Field3 | Field4 | Field5 | Field6 | Field7 | Field8 | Field9 | Field10 | Field11 |
 | PLK3&TBCK | 0.7989492 | 0.7226421 | 0.20027153 | 13 | 1 | 1 | PASS | 29 | PASS | TRUE |
 | FOSL2&PCSK6 | 0.7622937 | 0.7454404 | 0.33540305 | 4 | 1 | 1 | PASS | 42 | PASS | TRUE |
 | NXNL2&ZNF284 | 0.50210005 | 0.44459563 | 0.24193585 | 4 | 1 | 1 | PASS | 33 | PASS | TRUE | 
 | ELOVL5&SF3B6 | 0.9613663 | 0.7704665 | 0.20414203 | 123 | 1 | 1 | PASS | 28 | PASS | TRUE |
 | ATG7&SNTG2 | 0.8318473 | 0.81098264 | 0.23347028 | 8 | 1 | 1 | PASS | 31 | PASS | TRUE |
+
+
+Some fields will be removed in the future version of ChimeRScope and the list will be automatically filtered. The current version lists all the fields for debugging purpose. We recommend that users should use **```awk```** (linux) or **```excel```** to further filter this list. 
+
+Example code: 
+
+>`cd chimeRScope_out/` <br>
+>`cat raw_FESRs.txt_rawFusions.txt | awk '$5>=5 && $6<200 && $7<200 && $8=="PASS" && $9<200 && $10=="PASS" {print}' > finalFusions.txt`
