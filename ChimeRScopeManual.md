@@ -180,7 +180,7 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 
 | MaxScore_read1 | Weightage_Gene(s)1 | MaxScore_read2 | Weightage_Gene(s)2 | ReadName | PE_read | Gene(s)1 | Gene(s)2 |
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|
-| 85      | 128.36337 | 85 | 0.0 |@Read_00001 |[seq1]X[seq2] |[BCR1] |[] |
+| 85      | 128.36337 | 85 | 0.0 | @Read_00001 | [SEQ1]X[SEQ2] | [BCR1] | [ ] |
 | col 2 is      | centered      |   $12 |$1600 |$1600 |$1600 |$1600 |$1600 |
 | zebra stripes | are neat      |    $1 |$1600 |$1600 |$1600 |$1600 |$1600 |
 ---
