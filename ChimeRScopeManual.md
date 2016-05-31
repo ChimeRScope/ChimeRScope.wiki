@@ -283,3 +283,11 @@ Delimiter of the text file is ";". Each field is shown as follows,
 
 
 - **```examiner_fusionSeqs.txt```** contains sequences near fusion junctions for selected fusion genes (based on option **```-i```**). It is a tab-delimited text file. First field is the name of the fusion gene **```[Gene1&Gene2]```**. The second field is the fusion sequences near each side of the fusion junction (~ +/-100bp), separated by "|||" (Gene1_100bp|||Gene2_100bp). 
+
+
+- **```examiner_finalResult.txt```** outputs the fusion gene in table format 
+
+| 0.798956 | 14 | PLK3 | chr1 | 44802955 | 5p | [NM_004073] | TBCK | chr4 | 106231779 | 3p | [NM_033115, NM_001163436, NM_001163435, NM_001290768] |
+| 0.7622937 | 4 | FOSL2 | chr2 | 28404357 | 5p | [NM_005253] | PCSK6 | chr15 | 101313377 | 3p | [NM_001291309, NM_138319, NM_002570] |
+| 0.50210005 | 4 | NXNL2 | chr9 | 88575090 | 5p | [NM_145283] | ZNF284 | chr19 | 44082015 | 3p | [NM_001037813] |
+| ------------- |:-------------:| -----:|-----:| -----:|-----:|-----:|-----:| -----:|-----:|-----:|-----:| 
