@@ -1,1 +1,1 @@
-Email: LiYouBioinfo@foxmail.com 
+Questions for Usage, please send email to LiYouBioinfo@foxmail.com 
