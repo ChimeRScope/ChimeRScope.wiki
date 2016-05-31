@@ -178,6 +178,11 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 >	`-t 20 \`<br>
 >	`-o chimeRScope_out `<br>
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 ---
 
 ####  Usage for ChimeRScope Sweeper
