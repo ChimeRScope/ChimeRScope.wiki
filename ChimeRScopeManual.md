@@ -1,7 +1,5 @@
 ## User manual for ChimeRScope
 
-Menu: 
-
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example) Step 0: Customize GF-library 
 
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs) Step 1: ChimeRScope Scanner 
