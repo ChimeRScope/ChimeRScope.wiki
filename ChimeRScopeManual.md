@@ -226,7 +226,8 @@ Some fields will be removed in the future version of ChimeRScope and the list wi
 
 Example code: 
 
->`cd chimeRScope_out/` <br>
+>`cd chimeRScope_out/`
+
 >`cat raw_FESRs.txt_rawFusions.txt | awk '$5>=5 && $6<200 && $7<200 && $8=="PASS" && $9<200 && $10=="PASS" {print}' > finalFusions.txt`
 
 The **```awk```** example code above suggest the final fusions should have more than 5 FESRs (**```$5>=5```**, read number filter), with the counts of each fusion partner less than 200 times (**```$6<200 && $7<200```**, adapter contamination filters). Genes from the same gene family will also be filtered out (**```$8=="PASS"```**, gene family filter). The alignment score should be less than 200 bits (**```$9<200```**, filter-out false positives caused by similar sequences). NCBI BLAST defines that results with alignment scores more than 100 for long sequences as significant results. We choose a larger score (200) to prevent filtering out true fusions. The last filter in 10th column checks the chromosomal distance of two genes. We filter out potential read-throughs use this filter (**```$10=="PASS"```**). 
