@@ -295,5 +295,3 @@ Delimiter of the text file is ";". Each field is shown as follows,
 
 Example SVG image [HNRNPM_VAV1.svg](https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg)
 
-
-![](https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg)
