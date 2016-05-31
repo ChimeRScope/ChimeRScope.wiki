@@ -201,4 +201,19 @@ ChimeRScope Scanner outputs a file named **```raw_FESRs.txt```** under **```chim
 >	`-rn 2 \`<br>
 >	`-lib hg38_mRNA_k17 `<br>
 
+######Example output format
 
+ChimeRScope Sweeper outputs two files
+
+>	**```raw_FESRs.txt.obj```** <br>
+>	**```raw_FESRs.txt_rawFusions.txt```**<br>
+
+The first file is a binary file with all the FESRs sequences, which will be used for ChimeRScope Examiner. The second file, **```raw_FESRs.txt_rawFusions.txt```**, shows the list of the fusion candidates. It is a tab-delimited file with following information.
+
+| FusionGene(G1&G2) | ConfidentScore | FESR_MaxScore | FESR_MinScore | NumberOfFESRs | Gene1_count | Gene2_count       | Gene(s)2 | Homology | AlignmentScore | Distance_ReadThrough | InReferenceList |
+| ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
+| PLK3&TBCK | 0.7989492 | 0.7226421 | 0.20027153 | 13 | 1 | 1 | PASS | 29 | PASS | TRUE |
+| FOSL2&PCSK6 | 0.7622937 | 0.7454404 | 0.33540305 | 4 | 1 | 1 | PASS | 42 | PASS | TRUE |
+| NXNL2&ZNF284 | 0.50210005 | 0.44459563 | 0.24193585 | 4 | 1 | 1 | PASS | 33 | PASS | TRUE | 
+| ELOVL5&SF3B6 | 0.9613663 | 0.7704665 | 0.20414203 | 123 | 1 | 1 | PASS | 28 | PASS | TRUE |
+| ATG7&SNTG2 | 0.8318473 | 0.81098264 | 0.23347028 | 8 | 1 | 1 | PASS | 31 | PASS | TRUE |
