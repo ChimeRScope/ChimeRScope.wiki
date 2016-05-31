@@ -199,7 +199,7 @@ ChimeRScope Scanner outputs a file named **```raw_FESRs.txt```** under **```chim
 >	`-cc 0.2 \`<br>
 >	`-mc 0.36 \`<br>
 >	`-rn 2 \`<br>
->	`-lib hg38_mRNA_k17 `<br>
+>	`-lib [PATH2LibRoot]/hg38_mRNA_k17 `<br>
 
 ######Example output format
 
@@ -239,10 +239,18 @@ The **```awk```** example code above suggest the final fusions should have more 
 
 ###### ChimeRScope Examiner performs post analysis for fusion junction sequences and graphical outputs 
 
-Run this command under **```chimeRScope_out/```**, or change the input files accordingly. 
+Run this command under **```chimeRScope_out/```**, or change the input files **```-i```** and **```-indir```** accordingly. 
 
 > `java -Xmx10g -jar ChimeRScope.jar Examiner \`<br>
 >	`-i finalFusions.txt \`<br>
 >	`-indir ./ \`<br>
->	`-lib hg38_mRNA_k17 \`<br>
+>	`-lib [PATH2LibRoot]/hg38_mRNA_k17 \`<br>
 >	`-o chimeRScope_ExaminerOut `<br>
+
+ChimeRScope Sweeper outputs several files under **```chimeRScope_ExaminerOut```** (unless specified with other names using **```-o```**) 
+
+>	**```examiner_alignResult.txt```** <br>
+>	**```examiner_fusionSeqs.txt```**<br>
+>	**```examiner_finalResult.txt```**<br>
+>	**```svgFigures.zip```**<br>
+>	**```svgFigures```**<br> [directory]
