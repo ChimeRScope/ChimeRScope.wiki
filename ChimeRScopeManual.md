@@ -2,7 +2,7 @@
 
 Menu: 
 
-Customize GF-library :arrow_down: ()
+Customize GF-library [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example)
 
 
 
