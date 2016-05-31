@@ -255,7 +255,6 @@ ChimeRScope Sweeper outputs several files under **```chimeRScope_ExaminerOut```*
 >	**```svgFigures.zip```**<br>
 >	**```svgFigures```** **[directory]**<br> 
 
----
 
 - **```examiner_alignResult.txt```** shows alignment results for all FESRs. We plan to replace this file in the future: 
 
@@ -283,4 +282,4 @@ Delimiter of the text file is ";". Each field is shown as follows,
 | 13 | 241	241	G	A | variation list, separated by ";" |
 
 
-
+- **```examiner_fusionSeqs.txt```** contains sequences near fusion junctions for selected fusion genes (based on option **```-i```**). It is a tab-delimited text file. First field is the name of the fusion gene **```[Gene1&Gene2]```**. The second field is the fusion sequences near each side of the fusion junction (+/-100bp), separated by |||. 
