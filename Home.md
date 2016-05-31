@@ -33,8 +33,9 @@ Other technical advantages of ChimeRScope include
 
 **Examiner** - Alignment module to determine fusion junctions. Also generates SVG outputs 
 
-# Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-&-Installations#installation)
 # User manual
+
+Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-&-Installations#installation)
 
 **[Complete pipeline](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)**
 
