@@ -232,3 +232,17 @@ Example code:
 
 The **```awk```** example code above suggest the final fusions should have more than 5 FESRs (**```$5>=5```**, read number filter), with the counts of each fusion partner less than 200 times (**```$6<200 && $7<200```**, adapter contamination filters). Genes from the same gene family will also be filtered out (**```$8=="PASS"```**, gene family filter). The alignment score should be less than 200 bits (**```$9<200```**, filter-out false positives caused by similar sequences). NCBI BLAST defines that results with alignment scores more than 100 for long sequences as significant results. We choose a larger score (200) to prevent filtering out true fusions. The last filter in 10th column checks the chromosomal distance of two genes. We filter out potential read-throughs use this filter (**```$10=="PASS"```**). 
 
+---
+
+####  Usage for ChimeRScope Examiner
+
+
+###### ChimeRScope Examiner performs post analysis for fusion junction sequences and graphical outputs 
+
+Run this command under **```chimeRScope_out/```**, or change the input files accordingly. 
+
+> `java -Xmx10g -jar ChimeRScope.jar Examiner \`<br>
+>	`-i finalFusions.txt \`<br>
+>	`-indir ./ \`<br>
+>	`-lib hg38_mRNA_k17 \`<br>
+>	`-o chimeRScope_ExaminerOut `<br>
