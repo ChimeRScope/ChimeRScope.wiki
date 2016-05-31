@@ -180,7 +180,7 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 
 ######Example output format (tab-delimited text file)
 
-| MaxScore_read1 | Weightage_Gene(s)1 | MaxScore_read2 | Weightage_Gene(s)2 | ReadName | PE_read | Gene(s)1 | Gene(s)2 |
+| MaxScore_read1 | Weightage_Gene(s)1 | MaxScore_read2 | Weightage_Gene(s)2 | ReadName | PE_read | Gene(s)1       | Gene(s)2 |
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|
 | 85      | 128.36337 | 85 | 0.0 | @Read_00001 | [SEQ1]X[SEQ2] | [BCR] | [ ] |
 | 85      | 96.64947 | 85 | 11.598286 | @Read_00002 | [SEQ1]X[SEQ2] | [BCR] | [ABL1] |
