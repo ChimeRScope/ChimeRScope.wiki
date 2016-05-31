@@ -11,7 +11,7 @@ Menu:
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version) Step 3: Manual filtering 
 
 
-Step 4: ChimeRScope Examiner[:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
+[:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner) Step 4: ChimeRScope Examiner
 
 
 ###  Gene Fingerprint library
