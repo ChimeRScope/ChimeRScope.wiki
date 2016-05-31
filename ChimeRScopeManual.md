@@ -253,4 +253,31 @@ ChimeRScope Sweeper outputs several files under **```chimeRScope_ExaminerOut```*
 >	**```examiner_fusionSeqs.txt```**<br>
 >	**```examiner_finalResult.txt```**<br>
 >	**```svgFigures.zip```**<br>
->	**```svgFigures```**[directory]<br> 
+>	**```svgFigures```** **[directory]**<br> 
+
+**```examiner_alignResult.txt```** shows alignment results for all FESRs. We plan to replace this file in the future: 
+
+One line example: 
+
+R_1759;false;TMEM82;NM_001013641;true;false;false;14-1;75;230-243;0;23;241	241	G	A
+
+Delimiter of the text file is ";". Each field is shown as follows,
+
+| FieldIndex | Example | Meaning |
+| ------------- |:-------------:| -------------:| 
+| 1 | R_1759 | ReadName |
+| 2 | false | Original direction of the gene. true=forward/sense, false=reverse/antisense |
+| 3 | TMEM82 | Official gene symbol |
+| 4 | NM_001013641 | RefSeq ID |
+| 5 | true | isRead1? true=read1, false=read2 |
+| 6 | false | isReversed? true=mapped to reverse direction (not reverse-complement) |
+| 7 | false | same strand as field 2? true=mapped to same strand | 
+| 8 | 14-1 | match coordinates in the read, from 14 to 1 |
+| 9 | 75 | length of the read, 75 |
+| 10 | 230-243 | match coordinates in the transcript |
+| 11 | 0 | deprecated | 
+| 12 | 23 | alignment score | 
+| 13 | 241	241	G	A | variation list, separated by ";" |
+
+
+
