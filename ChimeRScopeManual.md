@@ -210,7 +210,7 @@ ChimeRScope Sweeper outputs two files
 
 The first file is a binary file with all the FESRs sequences, which will be used for ChimeRScope Examiner. The second file, **```raw_FESRs.txt_rawFusions.txt```**, shows the list of the fusion candidates. It is a tab-delimited file with following information.
 
-| FusionGene(G1&G2) | ConfidentScore | FESR_MaxScore | FESR_MinScore | NumberOfFESRs | Gene1_count | Gene2_count       | Gene(s)2 | Homology | AlignmentScore | Distance_ReadThrough | InReferenceList |
+| FusionGene(G1&G2) | ConfidentScore | FESR_MaxScore | FESR_MinScore | NumberOfFESRs | Gene1_count | Gene2_count       | Homology | AlignmentScore | Distance_ReadThrough | InReferenceList |
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
 | PLK3&TBCK | 0.7989492 | 0.7226421 | 0.20027153 | 13 | 1 | 1 | PASS | 29 | PASS | TRUE |
 | FOSL2&PCSK6 | 0.7622937 | 0.7454404 | 0.33540305 | 4 | 1 | 1 | PASS | 42 | PASS | TRUE |
