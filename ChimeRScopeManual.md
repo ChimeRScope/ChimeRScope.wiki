@@ -224,6 +224,10 @@ In **```raw_FESRs.txt_rawFusions.txt```**:
 
 Some fields will be removed in the future version of ChimeRScope and the list will be automatically filtered. The current version lists all the fields for debugging purpose. We recommend that users should use **```awk```** (linux) or **```excel```** to further filter this list. 
 
+---
+
+####  Manually filtering (Recommended for current version)
+
 Example code: 
 
 >`cd chimeRScope_out/`
