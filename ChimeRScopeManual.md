@@ -291,3 +291,5 @@ Delimiter of the text file is ";". Each field is shown as follows,
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
 | 0.798956 | 14 | PLK3 | chr1 | 44802955 | 5p | [NM_004073] | TBCK | chr4 | 106231779 | 3p | [NM_033115, NM_001163436, NM_001163435, NM_001290768] | 
 
+- **```svgFigures.zip```** is the zipped file for **```svgFigures```** directory. **```svgFigures```** contains all svg figures for all fusion genes in the **```examiner_finalResult.txt```**
+
