@@ -287,5 +287,7 @@ Delimiter of the text file is ";". Each field is shown as follows,
 
 - **```examiner_finalResult.txt```** outputs the fusion gene in table format (tab-delimited)
 
-| 0.798956        14      PLK3    chr1    44802955        5p      [NM_004073]     TBCK    chr4    106231779       3p      [NM_033115, NM_001163436, NM_001163435, NM_001290768] |
-| ----- |
+| Field1 | Field2 | Field3 | Field4 | Field5 | Field6 | Field7 | Field8 | Field9 | Field10 | Field11 | Field12 |
+| ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
+| 0.798956 | 14 | PLK3 | chr1 | 44802955 | 5p | [NM_004073] | TBCK | chr4 | 106231779 | 3p | [NM_033115, NM_001163436, NM_001163435, NM_001290768] | 
+
