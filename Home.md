@@ -43,7 +43,7 @@ Other technical advantages of ChimeRScope include
 
 - **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
 
-- **ChimeRScope.jar Sweeper** [Instructions and outputs](Sweeper)
+- **ChimeRScope.jar Sweeper** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
 
 - Manually filtering \(optional\) [Instructions and outputs](Sweeper)
 
