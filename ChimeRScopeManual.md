@@ -259,7 +259,8 @@ ChimeRScope Sweeper outputs several files under **```chimeRScope_ExaminerOut```*
 
 One line example: 
 
-R_1759;false;TMEM82;NM_001013641;true;false;false;14-1;75;230-243;0;23;241	241	G	A
+| ------------- |
+| R_1759;false;TMEM82;NM_001013641;true;false;false;14-1;75;230-243;0;23;241	241	G	A |
 
 Delimiter of the text file is ";". Each field is shown as follows,
 
