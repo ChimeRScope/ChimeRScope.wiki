@@ -1,1 +1,1 @@
-![SVG test](https://github.com/ChimeRScope/ChimeRScope/blob/master/HNRNPM_VAV1.svg)
+![SVG test](https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg)
