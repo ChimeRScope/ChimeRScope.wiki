@@ -180,7 +180,7 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 
 ######Example output format (tab-delimited text file)
 
-ChimeRScope outputs a file named **```raw_FESRs.txt```** under **```chimeRScope_out```** (default, unless specified using **```-o```**) directory
+ChimeRScope Scanner outputs a file named **```raw_FESRs.txt```** under **```chimeRScope_out```** (by default, unless specified using **```-o```**) directory
 
 | MaxScore_read1 | Weightage_Gene(s)1 | MaxScore_read2 | Weightage_Gene(s)2 | ReadName | PE_read | Gene(s)1       | Gene(s)2 |
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|
