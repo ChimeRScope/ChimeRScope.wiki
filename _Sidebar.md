@@ -1,2 +1,1 @@
-For any bugs encountered when using ChimeRScope, please contact 
-LiYouBioinfo@foxmail.com
+Email: LiYouBioinfo@foxmail.com 
