@@ -296,3 +296,5 @@ Delimiter of the text file is ";". Each field is shown as follows,
 Example SVG image [HNRNPM_VAV1.svg](https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg)
 
 {newwindow:https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg}Google News Canada{newwindow}
+
+<a href="https://cdn.rawgit.com/ChimeRScope/ChimeRScope/master/HNRNPM_VAV1.svg" target="_blank">example</a>
