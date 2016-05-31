@@ -179,10 +179,10 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 >	`-o chimeRScope_out `<br>
 
 | MaxScore_read1 | Weightage_Gene(s)1 | MaxScore_read2 | Weightage_Gene(s)2 | ReadName | PE_read | Gene(s)1 | Gene(s)2 |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|
+| col 3 is      | right-aligned | $1600 |$1600 |$1600 |$1600 |$1600 |$1600 |
+| col 2 is      | centered      |   $12 |$1600 |$1600 |$1600 |$1600 |$1600 |
+| zebra stripes | are neat      |    $1 |$1600 |$1600 |$1600 |$1600 |$1600 |
 ---
 
 ####  Usage for ChimeRScope Sweeper
