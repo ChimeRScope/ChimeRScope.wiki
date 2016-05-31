@@ -287,7 +287,7 @@ Delimiter of the text file is ";". Each field is shown as follows,
 
 - **```examiner_finalResult.txt```** outputs the fusion gene in table format (tab-delimited)
 
-| ConfidenceScore | NumberOfFESRs | Gene1 | Gene1_chr | Gene1_fusionPoint | Gene1_fuseSide | Gene1_trans | Gene2 | Gene2_chr | Gene2_fusionPoint | Gene2_fuseSide | Gene2_trans |
+| ConfidentScore | NumberOfFESRs | Gene1 | Gene1_chr | Gene1_fusionPoint | Gene1_fuseSide | Gene1_trans | Gene2 | Gene2_chr | Gene2_fusionPoint | Gene2_fuseSide | Gene2_trans |
 | ------------- |:-------------:| -----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
 | 0.798956 | 14 | PLK3 | chr1 | 44802955 | 5p | [NM_004073] | TBCK | chr4 | 106231779 | 3p | [NM_033115, NM_001163436, NM_001163435, NM_001290768] | 
 
