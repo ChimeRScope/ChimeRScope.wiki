@@ -1,1 +1,1 @@
-Questions for Usage, please send email to LiYouBioinfo@foxmail.com 
+Questions for usage, please send email to LiYouBioinfo@foxmail.com 
