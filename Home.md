@@ -47,6 +47,6 @@ Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/
 
 - **ChimeRScope.jar Sweeper** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
 
-- Manually filtering \(optional\) [Instructions and outputs](Sweeper)
+- Manually filtering [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
 
-- **ChimeRScope.jar Examiner** [Instructions and outputs](Examiner)
+- **ChimeRScope.jar Examiner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
