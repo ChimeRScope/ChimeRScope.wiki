@@ -255,7 +255,9 @@ ChimeRScope Sweeper outputs several files under **```chimeRScope_ExaminerOut```*
 >	**```svgFigures.zip```**<br>
 >	**```svgFigures```** **[directory]**<br> 
 
-**```examiner_alignResult.txt```** shows alignment results for all FESRs. We plan to replace this file in the future: 
+---
+
+- **```examiner_alignResult.txt```** shows alignment results for all FESRs. We plan to replace this file in the future: 
 
 One line example: 
 
