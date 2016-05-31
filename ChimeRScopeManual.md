@@ -253,4 +253,4 @@ ChimeRScope Sweeper outputs several files under **```chimeRScope_ExaminerOut```*
 >	**```examiner_fusionSeqs.txt```**<br>
 >	**```examiner_finalResult.txt```**<br>
 >	**```svgFigures.zip```**<br>
->	**```svgFigures```**<br> [directory]
+>	**```svgFigures```**[directory]<br> 
