@@ -10,7 +10,7 @@ Other technical advantages of ChimeRScope include
 2. Works on other species as well.
 
    Many other tools are hard to configure for non-human species.
-3. Serves as a branch pipeline for regular RNA-seq data analysis pipeline (Toxedo pipeline).https://github.com/ChimeRScope/ChimeRScope/wiki/_new
+3. Serves as a branch pipeline for regular RNA-seq data analysis pipeline (Toxedo pipeline).
 
    Only analyze unmapped reads from Tuxedo pipeline. 
 
