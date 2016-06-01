@@ -27,10 +27,13 @@ Snapshot:
 >	`-lib [PATH2LibRoot]/hg38_mRNA_k17 `<br>
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version) Step 3: Manual filtering 
 
+Snapshot:
+
 >`cat raw_FESRs.txt_rawFusions.txt | awk '$5>=5 && $6<200 && $7<200 && $8=="PASS" && $9<200 && $10=="PASS" {print}' > finalFusions.txt`
 
-Snapshot:
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner) Step 4: ChimeRScope Examiner
+
+Snapshot:
 
 > `java -Xmx10g -jar ChimeRScope.jar Examiner \`<br>
 >	`-i finalFusions.txt \`<br>
