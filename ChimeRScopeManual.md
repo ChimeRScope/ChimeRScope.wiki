@@ -4,13 +4,39 @@
 
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs) Step 1: ChimeRScope Scanner 
 
+Snapshot:
+
+> `java -Xmx40g -jar ChimeRScope.jar Scanner \`<br>
+>	`-fq1 unmapped_1.fastq \`<br>
+>	`-fq2 unmapped_2.fastq \`<br>
+>	`-k 17 \`<br>
+>	`-d 12 \`<br>
+>	`-lib hg38_mRNA_k17 \`<br>
+>	`-t 20 \`<br>
+>	`-o chimeRScope_out `<br>
+
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example) Step 2: ChimeRScope Sweeper 
 
+Snapshot:
+
+> `java -Xmx40g -jar ChimeRScope.jar Sweeper \`<br>
+>	`-i chimeRScope_out/raw_FESRs.txt \`<br>
+>	`-cc 0.2 \`<br>
+>	`-mc 0.36 \`<br>
+>	`-rn 2 \`<br>
+>	`-lib [PATH2LibRoot]/hg38_mRNA_k17 `<br>
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version) Step 3: Manual filtering 
 
+>`cat raw_FESRs.txt_rawFusions.txt | awk '$5>=5 && $6<200 && $7<200 && $8=="PASS" && $9<200 && $10=="PASS" {print}' > finalFusions.txt`
 
+Snapshot:
 [:arrow_down:] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner) Step 4: ChimeRScope Examiner
 
+> `java -Xmx10g -jar ChimeRScope.jar Examiner \`<br>
+>	`-i finalFusions.txt \`<br>
+>	`-indir ./ \`<br>
+>	`-lib [PATH2LibRoot]/hg38_mRNA_k17 \`<br>
+>	`-o chimeRScope_ExaminerOut `<br>
 
 ###  Gene Fingerprint library
 
