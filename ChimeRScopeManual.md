@@ -195,7 +195,7 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 
 - Combine **```unmapped1.bam```** and **```unmapped.bam```**, sort by read name (**-n**)
 
-> `samtools cat -o merged_unmapped.bam unmapped.bam1 unmapped.bam`<br>
+> `samtools cat -o merged_unmapped.bam unmapped1.bam unmapped.bam`<br>
 > `samtools sort -n merged_unmapped.bam unmapped_sorted`<br>
 
 - Remove repeat reads (**-F 256**: discard all reads that are not primary alignment)
