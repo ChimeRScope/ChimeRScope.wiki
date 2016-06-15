@@ -7,3 +7,11 @@ This could be a common issue caused by the use of STAR aligner. STAR aligner out
 ChimeRScope Sweeper reads the outputs from Scanner (also tab delimited) and it reads the 7th and 8th fields (as fusion partners) from **```raw_FESRs.txt```**. Using fastq files outputs from STAR, ChimeRScope Scanner will include the full string of the read name into its output file. The extra code with tab delimiter in front of it will push the gene ID fields to 8th and 9th fields. That is how it causes the bug. 
 
 To solve this issue, simply run the following command for **```raw_FESRs.txt```**
+
+>`cat raw_FESRs.txt | sed -e 's/\t00\t/\t/' > raw_FESRs.txt_temp; mv raw_FESRs.txt_temp raw_FESRs.txt`
+
+Batch replacement, suppose you are in the previous directory of all your output files. 
+
+>`for i in */raw_FESRs.txt; do cat $i | sed -e 's/\t00\t/\t/' > ${i}_temp; mv ${i}_temp $i; done`
+
+
