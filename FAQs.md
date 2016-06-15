@@ -12,7 +12,7 @@ To solve this issue, simply run the following command for **```raw_FESRs.txt```*
 
 Batch replacement. CAUTION: this is one line command. 
 
-> \# e.g., Current directory
+> \# e.g., Current directory <br>
 > \# ./Sample1_ChimeRScope_out/raw_FESRs.txt
 > \# ./Sample2_ChimeRScope_out/raw_FESRs.txt
 > \# ./Sample3_ChimeRScope_out/raw_FESRs.txt
