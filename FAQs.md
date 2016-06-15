@@ -13,10 +13,10 @@ To solve this issue, simply run the following command for **```raw_FESRs.txt```*
 Batch replacement. CAUTION: this is one line command. 
 
 > \# e.g., Current directory <br>
-> \# ./Sample1_ChimeRScope_out/raw_FESRs.txt
-> \# ./Sample2_ChimeRScope_out/raw_FESRs.txt
-> \# ./Sample3_ChimeRScope_out/raw_FESRs.txt
-> \# ./SampleX_ChimeRScope_out/raw_FESRs.txt
+> \# ./Sample1_ChimeRScope_out/raw_FESRs.txt <br>
+> \# ./Sample2_ChimeRScope_out/raw_FESRs.txt <br>
+> \# ./Sample3_ChimeRScope_out/raw_FESRs.txt <br>
+> \# ./SampleX_ChimeRScope_out/raw_FESRs.txt <br>
 
 >`for i in */raw_FESRs.txt; do cat $i | sed -e 's/\t00\t/\t/' > ${i}_temp; mv ${i}_temp $i; done`
 
