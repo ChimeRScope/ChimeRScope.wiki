@@ -50,3 +50,7 @@ Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/
 - Manually filtering [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
 
 - **ChimeRScope.jar Examiner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
+
+
+
+# [Frequently Asked Questions](https://github.com/ChimeRScope/ChimeRScope/wiki/FAQs)
