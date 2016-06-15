@@ -10,7 +10,13 @@ To solve this issue, simply run the following command for **```raw_FESRs.txt```*
 
 >`cat raw_FESRs.txt | sed -e 's/\t00\t/\t/' > raw_FESRs.txt_temp; mv raw_FESRs.txt_temp raw_FESRs.txt`
 
-Batch replacement for all **```raw_FESRs.txt```** files, one level down to your current working directory. CAUTION: this is one line command. 
+Batch replacement. CAUTION: this is one line command. 
+
+> # e.g., Current directory
+> # ./Sample1_ChimeRScope_out/raw_FESRs.txt
+> # ./Sample2_ChimeRScope_out/raw_FESRs.txt
+> # ./Sample3_ChimeRScope_out/raw_FESRs.txt
+> # ./SampleX_ChimeRScope_out/raw_FESRs.txt
 
 >`for i in */raw_FESRs.txt; do cat $i | sed -e 's/\t00\t/\t/' > ${i}_temp; mv ${i}_temp $i; done`
 
