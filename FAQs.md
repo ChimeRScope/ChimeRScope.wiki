@@ -2,5 +2,5 @@
 
 This could be a common issue caused by the use of STAR aligner. STAR aligner outputs unmapped reads with the read name slightly changed. When we tested STAR aligner, STAR outputs the read name as followed
 
-> @READNAME\t00
+> @READNAME"TAB"00
 
