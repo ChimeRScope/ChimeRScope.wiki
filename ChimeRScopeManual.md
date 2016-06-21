@@ -20,7 +20,7 @@ Snapshot:
 Snapshot:
 
 > `java -Xmx40g -jar ChimeRScope.jar Sweeper \`<br>
->	`-i chimeRScope_out/raw_FESRs.txt \`<br>
+>	`-indir chimeRScope_out/ \`<br>
 >	`-cc 0.2 \`<br>
 >	`-mc 0.36 \`<br>
 >	`-rn 2 \`<br>
@@ -240,8 +240,10 @@ ChimeRScope Scanner outputs a file named **```raw_FESRs.txt```** under **```chim
 
 ###### ChimeRScope Sweeper predicts fusion candidates from FESRs 
 
+## Note! -i is designed for Galaxy server version.
+
 > `java -Xmx40g -jar ChimeRScope.jar Sweeper \`<br>
->	`-i chimeRScope_out/raw_FESRs.txt \`<br>
+>	`-indir chimeRScope_out/ \`<br>
 >	`-cc 0.2 \`<br>
 >	`-mc 0.36 \`<br>
 >	`-rn 2 \`<br>
@@ -251,7 +253,7 @@ ChimeRScope Scanner outputs a file named **```raw_FESRs.txt```** under **```chim
 
 ChimeRScope Sweeper outputs two files
 
->	**```raw_FESRs.txt.obj```** <br>
+>	**```FESRs_fasta.obj```** <br>
 >	**```raw_FESRs.txt_rawFusions.txt```**<br>
 
 The first file is a binary file with all the FESRs sequences, which will be used for ChimeRScope Examiner. The second file, **```raw_FESRs.txt_rawFusions.txt```**, shows the list of the fusion candidates. It is a tab-delimited file with following information.
