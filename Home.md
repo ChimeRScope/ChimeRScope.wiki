@@ -1,6 +1,6 @@
-## Welcome to the ChimeRScope wiki!
+## Welcome to the ChimeRScope wiki! 
 
-### [Download link for ChimeRScope standalone version] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
+###### [Download link for ChimeRScope standalone version] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
 
 _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel alignment-free approach for discovering fusion genes from transcriptome-sequencing (RNA-seq) datasets. Prediction results from simulated datasets and real datasets show that our method achieves the best prediction accuracy, comparing to all other published methods (SOAPfuse, JAFFA, FusionCatcher, etc.). 
 
