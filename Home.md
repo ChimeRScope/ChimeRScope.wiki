@@ -1,10 +1,17 @@
 ## Welcome to the ChimeRScope wiki! 
 
-_ChimeRScope_ is a java application (distributed as JAR file) that uses a novel alignment-free approach for discovering fusion genes from transcriptome-sequencing (RNA-seq) datasets. Prediction results from simulated datasets and real datasets show that our method achieves the best prediction accuracy, comparing to all other published methods (SOAPfuse, JAFFA, FusionCatcher, etc.). 
+_ChimeRScope_ is a java application (distributed as JAR file) that uses a novel alignment-free approach for discovering fusion genes from transcriptome-sequencing (RNA-seq) datasets. Prediction results from simulated datasets and real datasets show that our method achieves the best prediction accuracy, comparing to all other popular methods. 
 
 ###### [ChimeRScope manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 ###### [ChimeRScope download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
 
+- **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
+
+- **ChimeRScope.jar Sweeper** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
+
+- Manually filtering [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
+
+- **ChimeRScope.jar Examiner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
 
 
 
@@ -27,17 +34,6 @@ Other technical advantages of ChimeRScope include
 ---
 
 
-## Tools
-
-**ChimeRScope.jar** has 4 different tools
-
-**Builder**  - Create Gene Fingerprint library (GF-library)
-
-**Scanner**  - Identify Fusion Event Supporting Reads (FESRs)
-
-**Sweeper**  - Predict fusions from FESRs
-
-**Examiner** - Alignment module to determine fusion junctions. Also generates SVG outputs 
 
 # User manual
 
@@ -48,14 +44,6 @@ Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/
 - [Download](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example)\]
 
 - **Discordant alignment** (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
-
-- **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
-
-- **ChimeRScope.jar Sweeper** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
-
-- Manually filtering [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
-
-- **ChimeRScope.jar Examiner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
 
 
 
