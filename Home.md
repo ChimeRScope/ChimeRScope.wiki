@@ -2,29 +2,34 @@
 
 _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel alignment-free approach for discovering fusion genes from transcriptome-sequencing (RNA-seq) datasets. Prediction results from simulated datasets and real datasets show that our method achieves the best prediction accuracy, comparing to all other popular methods. 
 
+===
 
 ### Useful links: 
 
+---
 ##### [ChimeRScope pipeline Manuals ] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
-- **ChimeRScope.jar Builder** [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
+- **Discordant alignment**: [Instructions] (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
 
-- **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
 
-- **ChimeRScope.jar Sweeper** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
+- **ChimeRScope.jar *Builder***: [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
 
-- Manually filtering [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
+- **ChimeRScope.jar Scanner**: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
 
-- **ChimeRScope.jar Examiner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
+- **ChimeRScope.jar Sweeper**: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
+
+- **Manually filtering**: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
+
+- **ChimeRScope.jar Examiner**: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
 
 
 ##### [ChimeRScope download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
 
+---
 
 
 
-
-Other technical advantages of ChimeRScope include
+ChimeRScope advantages
 
 1. Easy to install and configure.
 
