@@ -35,7 +35,7 @@ Other technical advantages of ChimeRScope include
 
 # User manual
 
-Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-&-Installations#installation)
+Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
 
 **[Complete pipeline](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)**
 
