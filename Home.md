@@ -12,7 +12,7 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ##### :question:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
-- Discordant alignment: [Instructions] (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
+- Discordant alignment: [Instructions] (Use Tophat as an example) (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
 
 - **ChimeRScope** *Builder*: [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
 
@@ -48,19 +48,3 @@ ChimeRScope advantages
    ChimeRScope offers SVG outputs. We also provides wrapper scripts for ChimeRScope Galaxy server version. 
 
 ---
-
-
-
-# User manual
-
-Download ChimeRScope.jar from [here](https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
-
-**[Complete pipeline](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)**
-
-- [Download](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) **GF-library** or **Customize** your own GF-library \[[Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#customize-your-own-library-files-hg38-as-an-example)\]
-
-- **Discordant alignment** (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
-
-
-
-# [Frequently Asked Questions](https://github.com/ChimeRScope/ChimeRScope/wiki/FAQs)
