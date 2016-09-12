@@ -4,6 +4,8 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ###### [ChimeRScope manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
+- **ChimeRScope.jar Builder** [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
+
 - **ChimeRScope.jar Scanner** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
 
 - **ChimeRScope.jar Sweeper** [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
