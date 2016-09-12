@@ -10,7 +10,7 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ##### :package: [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation) 
 
-##### :question:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
+##### :green_book:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
 - Discordant alignment: [Instructions] (Use Tophat as an example) (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
 
