@@ -8,7 +8,7 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ---
 
-##### [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation) :package: 
+##### :package: [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation) 
 
 ##### :question:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
@@ -22,10 +22,10 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 - Manually filtering: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
 
-- ChimeRScope *Examiner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
+-- ChimeRScope *Examiner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
 
 
-##### [ChimeRScope FAQs] (https://github.com/ChimeRScope/ChimeRScope/wiki/FAQs):question:  
+##### :question: [ChimeRScope FAQs] (https://github.com/ChimeRScope/ChimeRScope/wiki/FAQs)
 
 ---
 
