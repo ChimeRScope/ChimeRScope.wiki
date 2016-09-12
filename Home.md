@@ -12,7 +12,7 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ##### :green_book:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
-- Discordant alignment: [Instructions] (Use Tophat as an example) (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
+- Discordant alignment: (Use Tophat as an example)  [Instructions] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
 
 - **ChimeRScope** *Builder*: [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
 
