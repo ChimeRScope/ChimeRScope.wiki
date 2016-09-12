@@ -8,12 +8,11 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ---
 
-##### :link: [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation)
+##### :link: [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation) :package: 
 
 ##### :question:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
 - Discordant alignment: [Instructions] (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
-
 
 - ChimeRScope *Builder*: [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
 
