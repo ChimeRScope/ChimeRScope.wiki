@@ -14,15 +14,15 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 - Discordant alignment: [Instructions] (Use Tophat as an example) [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#extract-discordant-reads)
 
-- ChimeRScope *Builder*: [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
+- **ChimeRScope** *Builder*: [Instructions](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#download-links-for-pre-built-gf-libraries) 
 
-- ChimeRScope.jar *Scanner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
+- **ChimeRScope** *Scanner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-scanner)
 
-- ChimeRScope *Sweeper*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
+- **ChimeRScope** *Sweeper*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#chimerscope-sweeper-predicts-fusion-candidates-from-fesrs)
 
 - Manually filtering: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#manually-filtering-recommended-for-current-version)
 
--- ChimeRScope *Examiner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
+- **ChimeRScope** *Examiner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
 
 
 ##### :question: [ChimeRScope FAQs] (https://github.com/ChimeRScope/ChimeRScope/wiki/FAQs)
