@@ -8,7 +8,7 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 
 ---
 
-##### :link: [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation) :package: 
+##### [ChimeRScope installation and download link] (https://github.com/ChimeRScope/ChimeRScope/wiki/Downloads-and-Installations#installation) :package: 
 
 ##### :question:  [ChimeRScope pipeline Manuals] (https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual)
 
