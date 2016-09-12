@@ -25,6 +25,8 @@ _ChimeRScope_ is a java application (distributed as JAR file) that uses a novel 
 - ChimeRScope *Examiner*: [Instructions and outputs](https://github.com/ChimeRScope/ChimeRScope/wiki/ChimeRScopeManual#usage-for-chimerscope-examiner)
 
 
+##### [ChimeRScope FAQs] (https://github.com/ChimeRScope/ChimeRScope/wiki/FAQs):question:  
+
 ---
 
 
