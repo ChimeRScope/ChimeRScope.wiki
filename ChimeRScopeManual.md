@@ -190,9 +190,9 @@ Pass the GF-library to ChimeRScope.jar by specify the directory and the prefix o
 
 **```accepted_hits.bam```** and **```unmapped.bam```** 
 
-- Extract reads with mate unmapped (**-f 8**) using **samtools**
+- Extract reads that are not properly mapped as pairs (**-F 2**) using **samtools**
 
-> `samtools view -f 8 -b accepted_hits.bam > unmapped1.bam`
+> `samtools view -F 2 -b accepted_hits.bam > unmapped1.bam`
 
 - Combine **```unmapped1.bam```** and **```unmapped.bam```**, sort by read name (**-n**)
 
