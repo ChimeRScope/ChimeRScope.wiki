@@ -52,7 +52,7 @@ Snapshot:
 
 #### Download links for pre-built GF-libraries
 
-[NCBI RefSeq hg38 k17](https://drive.google.com/file/d/0B3_OXqkiNsjaLXlxVU5sZ0lkYzA/view?usp=sharing)
+[NCBI RefSeq hg38 k17](https://docs.google.com/uc?export=download&confirm=yJAT&id=0B3_OXqkiNsjaLXlxVU5sZ0lkYzA)
 
 ===
 
