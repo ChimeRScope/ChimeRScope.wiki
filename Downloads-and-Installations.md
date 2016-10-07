@@ -20,4 +20,4 @@
 
 ## ChimeRScope wrapper script for Galaxy server
 
-- [ChimeRScope Scanner]()
+- [Download here](https://drive.google.com/file/d/0B3_OXqkiNsjaV1pQRC1qS1RXOWc/view)
