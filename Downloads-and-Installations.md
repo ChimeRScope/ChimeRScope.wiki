@@ -17,3 +17,7 @@
 
 [bedTools](http://bedtools.readthedocs.io/en/latest/content/tools/bamtofastq.html): Used for converting Bam files to fastq files
 
+
+## ChimeRScope wrapper script for Galaxy server
+
+- [ChimeRScope Scanner]()
