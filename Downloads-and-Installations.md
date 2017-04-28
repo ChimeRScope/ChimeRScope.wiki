@@ -1,6 +1,6 @@
 ## Installation
 
-- [Download ChimeRScope.jar](https://docs.google.com/uc?authuser=0&id=0B3_OXqkiNsjaRjVvOEU2TmozSGs&export=download)
+- [Download ChimeRScope.jar](https://www.unemed.com/product/chimerscope)
 
 - Set up **jre7** or higher (from oracle.com [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 
