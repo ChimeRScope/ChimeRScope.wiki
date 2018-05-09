@@ -1,6 +1,6 @@
 ## Installation
 
-- [Download ChimeRScope](https://www.unemed.com/product/chimerscope)
+- Download ChimeRScope: Please contact the corresponding author Dr. Guda (babu.guda@unmc.edu) for a copy of this software
 
 - Set up **jre7** or higher (from oracle.com [link](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 
